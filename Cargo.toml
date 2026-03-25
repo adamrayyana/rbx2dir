@@ -1,0 +1,11 @@
+[package]
+name = "rbx2dir"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0"
+rbx_binary = "2.0.1"
+rbx_dom_weak = "4.1.0"
+rbx_xml = "2.0.1"
+serde_json = "1.0"
